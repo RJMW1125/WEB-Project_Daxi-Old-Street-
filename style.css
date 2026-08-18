@@ -1,0 +1,349 @@
+/* 重置與基礎樣式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font: 400 16px/1.6 "Microsoft JhengHei", sans-serif;
+  color: #333;
+  background: #f5f5f5;
+}
+
+/* 1. 版面配置 */
+.container {
+  min-width: 600px;
+  max-width: 1080px;
+  margin: 0 auto;
+  background: #fff;
+  position: relative;
+}
+
+/* 頁首 */
+header {
+  background: linear-gradient(rgba(240, 230, 210, 0.85), rgba(250, 245, 235, 0.85)), 
+              url('https://www.taiwan.net.tw/att/1/big_scenic_spots/pic_A12-00244_7.JPG') center/cover;
+  padding: 40px 20px 20px;
+  text-align: center;
+  position: relative;
+  border-bottom: 3px solid #d4c5a0;
+}
+
+.header-text {
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #5d4e37;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(255,255,255,0.9);
+}
+
+/* 2. 選擇器 - 相鄰兄弟 */
+h1 + .subtitle {
+  font-size: 1.1em;
+  color: #5d4e37;
+  margin-bottom: 0;
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.9);
+}
+
+/* 右上角徽章 - absolute定位 */
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: rgba(232, 180, 184, 0.95);
+  color: #5d4e37;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.85em;
+  font-weight: 600;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* 導覽列 - 固定在頂端 */
+nav {
+  position: sticky;
+  top: 0;
+  background: #e8dcc8;
+  padding: 15px 20px;
+  text-align: center;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-btn {
+  display: inline-block;
+  background: #d4c5a0;
+  color: #5d4e37;
+  padding: 12px 30px;
+  margin: 0 8px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.3s;
+  font-weight: 500;
+}
+
+/* 連結五態 */
+.nav-btn:link {
+  background: #d4c5a0;
+}
+
+.nav-btn:visited {
+  background: #c9ba95;
+}
+
+.nav-btn:hover {
+  background: #bfae88;
+}
+
+.nav-btn:active {
+  background: #b0a080;
+}
+
+.nav-btn:focus {
+  outline: 3px solid #8b7355;
+  outline-offset: 2px;
+  background: #c4b590;
+}
+
+/* 主要內容區 */
+.content-wrapper {
+  padding: 30px 20px;
+  overflow: hidden;
+}
+
+/* 雙欄佈局 - float */
+.main {
+  float: left;
+  width: 72%;
+  padding-right: 20px;
+}
+
+.sidebar {
+  float: right;
+  width: 25%;
+  background: #faf8f3;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #e8dcc8;
+}
+
+/* 清除浮動 */
+.content-wrapper::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* 編輯資訊 */
+.meta {
+  font-size: 0.9em;
+  color: #8b7355;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e8dcc8;
+}
+
+/* 2. 選擇器 - 一般兄弟 */
+.meta ~ .btn {
+  margin-top: 25px;
+}
+
+/* 3. 文字樣式 - blockquote */
+blockquote {
+  background: #faf8f3;
+  border-left: 5px solid #c9ba95;
+  padding: 20px;
+  margin: 25px 0;
+  font-style: italic;
+  color: #5d4e37;
+  text-shadow: 1px 1px 1px rgba(255,255,255,0.8);
+  border-radius: 4px;
+}
+
+/* 圖片右浮動繞排 */
+.figure {
+  float: right;
+  width: 45%;
+  margin: 0 0 20px 25px;
+}
+
+.figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border: 3px solid #e8dcc8;
+}
+
+/* 清除浮動 */
+.clear-float {
+  clear: both;
+}
+
+/* 副標題 */
+h2 {
+  font-size: 1.8em;
+  color: #5d4e37;
+  margin: 30px 0 20px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #d4c5a0;
+}
+
+h3 {
+  font-size: 1.3em;
+  color: #6f5e46;
+  margin: 25px 0 15px;
+  text-align: center;
+}
+
+/* 4. 表格樣式 */
+.historic-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.historic-table caption {
+  font-size: 1.2em;
+  font-weight: bold;
+  padding: 15px;
+  background: #faf8f3;
+  border-radius: 8px 8px 0 0;
+  color: #5d4e37;
+}
+
+.historic-table thead {
+  background: #e8dcc8;
+  color: #5d4e37;
+}
+
+.historic-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: bold;
+  border: 1px solid #d4c5a0;
+}
+
+.historic-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+}
+
+/* 第一欄淡色底 */
+.historic-table td:first-child {
+  background: #f5f1e8;
+  font-weight: 500;
+}
+
+/* 條紋列 */
+.historic-table tbody tr:nth-child(even) {
+  background: #fdfcfa;
+}
+
+.historic-table tbody tr:nth-child(odd) {
+  background: #fff;
+}
+
+.historic-table tbody tr:hover {
+  background: #faf8f3;
+}
+
+/* 2. 屬性選擇器 - 區域差異化 */
+.historic-table tr[data-area^="W"] td {
+  border-left: 4px solid #1e90ff;
+}
+
+.historic-table tr[data-area^="E"] td {
+  border-left: 4px solid #32cd32;
+}
+
+.historic-table tr[data-area^="N"] td {
+  border-left: 4px solid #ff6347;
+}
+
+.historic-table tr[data-area^="S"] td {
+  border-left: 4px solid #ff69b4;
+}
+
+.historic-table tr[data-area^="C"] td {
+  border-left: 4px solid #9370db;
+}
+
+/* 2. 屬性選擇器 - data-cat */
+tr[data-cat~="heritage"] td:first-child::after {
+  content: " 🏛️";
+}
+
+/* 2. 屬性選擇器 - 外部連結 */
+a[rel="external"]::after {
+  content: " ↗";
+  font-size: 0.8em;
+}
+
+/* 3. 側欄清單樣式 */
+.sidebar h4 {
+  font-size: 1.1em;
+  margin: 20px 0 10px;
+  color: #5d4e37;
+  border-bottom: 2px dotted #d4c5a0;
+  padding-bottom: 5px;
+}
+
+/* upper-roman + outside */
+.list-roman-outside {
+  list-style-type: upper-roman;
+  list-style-position: outside;
+  margin-left: 25px;
+  margin-bottom: 25px;
+}
+
+.list-roman-outside li {
+  margin-bottom: 10px;
+  padding-left: 8px;
+  color: #555;
+}
+
+/* lower-roman + inside */
+.list-roman-inside {
+  list-style-type: lower-roman;
+  list-style-position: inside;
+  background: #fff;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #e8dcc8;
+}
+
+.list-roman-inside li {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* 頁尾 */
+footer {
+  clear: both;
+  background: #e8dcc8;
+  color: #5d4e37;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+footer a {
+  color: #8b7355;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
